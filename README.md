@@ -1,6 +1,6 @@
 # Password Strength Analyzer
 
-A Python cybersecurity project that evaluates password strength and suggests improvements.
+A Python cybersecurity project that evaluates password strength using industry-standard password policies and suggests improvements.
 
 ## Features
 - Length validation
@@ -9,6 +9,9 @@ A Python cybersecurity project that evaluates password strength and suggests imp
 - Special character detection
 - Weak/Medium/Strong rating
 
+## Technologies
+- python
+- Regular Expressions(re)
 ## Run
 
 python main.py
